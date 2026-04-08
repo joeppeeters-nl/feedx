@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.mc_config.json
+.token.json
+google_credentials.json
+*.json.bak
+.env
+.DS_Store
